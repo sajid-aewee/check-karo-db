@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "check-karo-db", "check-karo-db.sqlproj", "{E14C78D5-D38C-4FAF-8B13-5AA90126911E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E14C78D5-D38C-4FAF-8B13-5AA90126911E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E14C78D5-D38C-4FAF-8B13-5AA90126911E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E14C78D5-D38C-4FAF-8B13-5AA90126911E}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{E14C78D5-D38C-4FAF-8B13-5AA90126911E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E14C78D5-D38C-4FAF-8B13-5AA90126911E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E14C78D5-D38C-4FAF-8B13-5AA90126911E}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2689F453-E631-4693-89F9-4E8A01DB2E06}
+	EndGlobalSection
+EndGlobal
